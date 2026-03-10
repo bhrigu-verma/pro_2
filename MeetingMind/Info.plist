@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Bundle Identity -->
+    <key>CFBundleIdentifier</key>
+    <string>com.yourname.meetingmind</string>
+    <key>CFBundleName</key>
+    <string>MeetingMind</string>
+    <key>CFBundleDisplayName</key>
+    <string>MeetingMind</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleExecutable</key>
+    <string>MeetingMind</string>
+    
+    <!-- App Store Category -->
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.productivity</string>
+    
+    <!-- Minimum macOS version -->
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    
+    <!-- Privacy Usage Descriptions -->
+    <key>NSMicrophoneUsageDescription</key>
+    <string>MeetingMind needs microphone access to capture your voice during meetings. Audio is processed entirely on your Mac and is never sent to any server.</string>
+    
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>MeetingMind uses on-device speech recognition to transcribe your meetings in real-time. All recognition happens locally on your Mac.</string>
+    
+    <key>NSCalendarsUsageDescription</key>
+    <string>MeetingMind reads your calendar to automatically match recordings with scheduled meetings. Calendar data stays on your Mac.</string>
+    
+    <key>NSRemindersUsageDescription</key>
+    <string>MeetingMind can create reminders from action items identified in your meetings, so nothing falls through the cracks.</string>
+    
+    <key>NSContactsUsageDescription</key>
+    <string>MeetingMind optionally uses your contacts to match action item owners with real people for better reminder creation.</string>
+    
+    <!-- High Resolution Capable -->
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    
+    <!-- Supports Secure Coding -->
+    <key>NSSupportsSecureStateCoding</key>
+    <true/>
+    
+    <!-- Application supports Retina displays -->
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+</dict>
+</plist>

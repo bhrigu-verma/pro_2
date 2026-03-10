@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- App Sandbox: Required for Mac App Store -->
+    <key>com.apple.security.app-sandbox</key>
+    <true/>
+    
+    <!-- Microphone access for recording user's voice -->
+    <key>com.apple.security.device.audio-input</key>
+    <true/>
+    
+    <!-- Network access for Claude API communication (text only) -->
+    <key>com.apple.security.network.client</key>
+    <true/>
+    
+    <!-- Read-write access to user-selected files (export) -->
+    <key>com.apple.security.files.user-selected.read-write</key>
+    <true/>
+    
+    <!-- Calendar read access for meeting matching -->
+    <key>com.apple.security.personal-information.calendars</key>
+    <true/>
+    
+    <!-- Address book read access for contact name matching (optional) -->
+    <key>com.apple.security.personal-information.addressbook</key>
+    <true/>
+    
+    <!-- In-App Purchase capability -->
+    <key>com.apple.developer.storekit.configuration</key>
+    <true/>
+    
+    <!-- Hardened Runtime: Allow JIT for whisper.cpp Metal compute (direct distribution only) -->
+    <key>com.apple.security.cs.allow-jit</key>
+    <false/>
+</dict>
+</plist>
